@@ -7,7 +7,7 @@ This will be a placeholder page where we will document technical aspects of our 
 
 In order that I2C works and is pulled-up to 3.3V the 0Hm resistance or bridge needs to be soldered. It's the number 6 count starting above the I2C connector, just at the left of the SPI connector in the line where the SO pin is:
 
-![Corrected labels](components/assets/cinread-correct-IO.jpg)
+![Corrected labels](https://github.com/martinberlin/H-cinread-it8951/raw/main/components/assets/cinread-correct-IO.jpg)
 
 If you compile the I2C scan example uncommenting it in CMakeLists:
 
