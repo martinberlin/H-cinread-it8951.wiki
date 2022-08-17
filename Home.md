@@ -17,6 +17,7 @@ In order that protocols I2C and SPI to work correctly a 0Hm resistance or bridge
 If you compile the I2C scan example uncommenting it in CMakeLists:
 
 `# 1st test I2C scan: Find your I2C addresses`
+
 `set(app_sources "tests/it8951-i2c-scan.cpp")`
 
 
