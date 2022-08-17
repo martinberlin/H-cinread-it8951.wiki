@@ -8,9 +8,9 @@ This will be a placeholder page where we will document technical aspects of our 
 * [CINWRITE SPI HAT](https://www.tindie.com/products/fasani/cinread-it8951-hat-for-parallel-epapers/) sold by us in Tindie. Ask as for older version if you need a better price.
 * Any 9.7" epaper display sold by XSRUPB or other trusted seller in Aliexpress. Some compatible models that I tested are: ED097OC1, ED097OC4, ED097TC2 [With different contrasts](https://github.com/vroland/epdiy#join-the-discussion) and VCOM settings.
 
-### A note about I2C
+### **Important** note about I2C and SPI
 
-In order that I2C works and is pulled-up to 3.3V the 0Hm resistance or bridge needs to be soldered. It's the number 6 count starting above the I2C connector, just at the left of the SPI connector in the line where the SO pin is:
+In order that protocols I2C and SPI to work correctly a 0Hm resistance or bridge needs to be soldered where is indicated in this image. It's the number 6 count starting above the I2C connector, just at the left of the SPI connector in the line where the SO pin is:
 
 ![Corrected labels](/martinberlin/H-cinread-it8951/raw/main/components/assets/cinread-correct-IO.jpg)
 
