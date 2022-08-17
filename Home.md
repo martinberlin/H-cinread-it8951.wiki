@@ -6,7 +6,7 @@ This will be a placeholder page where we will document technical aspects of our 
 
 * [DEXA-C097](https://www.good-display.com/product/425.html) 8-bit parallel epaper controller sold by Good Display (**DEXA** in further references)
 * [CINWRITE SPI HAT](https://www.tindie.com/products/fasani/cinread-it8951-hat-for-parallel-epapers/) sold by us in Tindie. Ask as for older version if you need a better price.
-* Any 9.7" epaper display sold by XSRUPB or other trusted seller in Aliexpress. Some compatible models that I tested are: ED097OC1, ED097OC4, ED097TC2 ([https://github.com/vroland/epdiy#join-the-discussion](With different contrasts) and VCOM settings)
+* Any 9.7" epaper display sold by XSRUPB or other trusted seller in Aliexpress. Some compatible models that I tested are: ED097OC1, ED097OC4, ED097TC2 [https://github.com/vroland/epdiy#join-the-discussion](With different contrasts) and VCOM settings.
 
 ### A note about I2C
 
