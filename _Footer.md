@@ -1,0 +1,1 @@
+CINWRITE v1.1 designed by [FASANI CORPORATION](https://fasani.de)
