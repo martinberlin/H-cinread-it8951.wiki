@@ -4,7 +4,7 @@ This will be a placeholder page where we will document technical aspects of our 
 
 ### Required hardware to make this work
 
-* [DEXA-C097](https://www.good-display.com/product/425.html) 8-bit parallel epaper controller sold by Good Display
+* [DEXA-C097](https://www.good-display.com/product/425.html) 8-bit parallel epaper controller sold by Good Display (**DEXA** in further references)
 * [CINWRITE SPI HAT](https://www.tindie.com/products/fasani/cinread-it8951-hat-for-parallel-epapers/) sold by us in Tindie. Ask as for older version if you need a better price.
 * Any 9.7" epaper display sold by XSRUPB or other trusted seller in Aliexpress. Some compatible models that I tested are: ED097OC1, ED097OC4, ED097TC2 ([https://github.com/vroland/epdiy#join-the-discussion](With different contrasts) and VCOM settings)
 
@@ -26,7 +26,7 @@ Found device at: 0x49 -> IT8951 DEXA board
 Found device at: 0x68 -> DS3231 RTC in this PCB
 ```
 
-Now what still did not work is SPI together when I2C is also connected. Is like the DEXA board below expects either SPI or I2C connected but not both. Needs further research.
+I2C works only in boards v1.1 or above. The pin routing had an error in first v1.0. Anyways if I2C is a problem and it does not work simple disconnect SDA & SCL and use SPI to communicate with DEXA board.
 
 ### Schematics and IO documentation
 
