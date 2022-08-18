@@ -5,7 +5,7 @@ This will be a placeholder page where we will document technical aspects of our 
 ### Required hardware to make this work
 
 * [DEXA-C097](https://www.good-display.com/product/425.html) 8-bit parallel epaper controller sold by Good Display (**DEXA** in further references)
-* [CINWRITE SPI HAT](https://www.tindie.com/products/fasani/cinread-it8951-hat-for-parallel-epapers/) sold by us in Tindie. Ask as for older version if you need a better price.
+* [CINWRITE SPI HAT](https://www.tindie.com/products/fasani/cinwrite-dexa-c097-hat-for-parallel-epapers/) sold by us in Tindie. Ask as for older version if you need a better price.
 * Any 9.7" epaper display sold by XSRUPB or other trusted seller in Aliexpress. Some compatible models that I tested are: ED097OC1, ED097OC4, ED097TC2 [With different contrasts](https://github.com/vroland/epdiy#join-the-discussion) and VCOM settings.
 
 ### **Important** note about I2C and SPI
@@ -32,3 +32,7 @@ I2C works only in boards v1.1 or above. The pin routing had an error in first v1
 ### Schematics and IO documentation
 
 https://github.com/martinberlin/H-cinread-it8951/tree/main/Schematic
+
+## Ask us for older version if you are interested in samples
+
+And please check our final product in the [Tindie store](https://www.tindie.com/products/fasani/cinwrite-dexa-c097-hat-for-parallel-epapers) so we can plan on making new versions when the first batch is gone.
